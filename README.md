@@ -25,6 +25,7 @@ Load the package with library(langscore)
 
 3. Example:
 
+```
 library(langscore)
 
 scores <- read_scores("student_scores.csv")
@@ -34,12 +35,16 @@ summary_df <- section_summary(one_student)
 ss <- make_score_set(one_student, summary_df)
 print(ss)
 plot_scores(ss)
+```
 
 Useable student names included in student_scores.csv:
 
 Emma Mitchell
+
 Daniel Rivera
+
 Sophia Bennett
+
 Ethan Parker
 
 4. AI use statement:
