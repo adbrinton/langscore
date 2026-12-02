@@ -27,7 +27,7 @@ Set working directory in RStudio to the folder with the csv file
 
 Load the package with library(langscore)
 
-4. Example:
+3. Example:
 
 ```
 library(langscore)
