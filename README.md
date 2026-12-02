@@ -19,9 +19,11 @@ Functions:
 
 2. How to install:
 devtools::install_github("adbrinton/langscore")
+Download student_scores.csv
+Set working directory in RStudio to the folder with the csv file
+Load the package with library(langscore)
 
 3. Example:
-```
 library(langscore)
 
 scores <- read_scores("student_scores.csv")
@@ -31,7 +33,12 @@ summary_df <- section_summary(one_student)
 ss <- make_score_set(one_student, summary_df)
 print(ss)
 plot_scores(ss)
-```
+
+Useable student names included in student_scores.csv:
+Emma Mitchell
+Daniel Rivera
+Sophia Bennett
+Ethan Parker
 
 4. AI use statement:
 ChatGPT was used to generate sample data for student_scores.csv
