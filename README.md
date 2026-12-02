@@ -53,3 +53,5 @@ Ethan Parker
 
 4. AI use statement:
 ChatGPT was used to generate sample data for student_scores.csv
+
+https://lis6371ab.blogspot.com/2026/12/final-project-langscore.html
