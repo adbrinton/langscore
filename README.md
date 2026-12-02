@@ -24,6 +24,7 @@ Set working directory in RStudio to the folder with the csv file
 Load the package with library(langscore)
 
 3. Example:
+
 library(langscore)
 
 scores <- read_scores("student_scores.csv")
@@ -35,6 +36,7 @@ print(ss)
 plot_scores(ss)
 
 Useable student names included in student_scores.csv:
+
 Emma Mitchell
 Daniel Rivera
 Sophia Bennett
