@@ -18,12 +18,16 @@ Functions:
     plot_scores() — draws the boxplot by core competency
 
 2. How to install:
+3. 
 devtools::install_github("adbrinton/langscore")
+
 Download student_scores.csv
+
 Set working directory in RStudio to the folder with the csv file
+
 Load the package with library(langscore)
 
-3. Example:
+4. Example:
 
 ```
 library(langscore)
