@@ -34,10 +34,11 @@ library(langscore)
 
 scores <- read_scores("student_scores.csv")
 scores <- clean_scores(scores)
-one_student <- filter_student(scores, "Daniel Rivera")  # use a name from the file
+one_student <- filter_student(scores, "Daniel Rivera")
 summary_df <- section_summary(one_student)
 ss <- make_score_set(one_student, summary_df)
 print(ss)
+summary(ss)
 plot_scores(ss)
 ```
 
@@ -52,6 +53,7 @@ Sophia Bennett
 Ethan Parker
 
 4. AI use statement:
-ChatGPT was used to generate sample data for student_scores.csv
+I used ChatGPT to generate the sample rows in student_scores.csv, and for debugging and minor corrections. 
+I tested and implemented any corrections myself and wrote the explanations/blog post myself.
 
 https://lis6371ab.blogspot.com/2026/12/final-project-langscore.html
